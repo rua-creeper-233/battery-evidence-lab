@@ -1,8 +1,9 @@
+/* Hallmark · checked: 2026-12-01 · genre: modern-minimal (inferred) · built: the project · redesign: polish */
 .hub-intro {
   padding: clamp(32px, 5vw, 72px) 0 24px;
   border-bottom: 1px solid var(--border-color);
 }
-.hub-intro h1 { margin: 0 0 12px; }
+.hub-intro h1 { margin: 0 0 12px; letter-spacing: -.025em; }
 .hub-intro p { max-width: 66ch; margin: 0; color: var(--text-secondary); }
 .learn-layout {
   display: grid;
@@ -24,12 +25,12 @@
   align-items: center;
   min-height: 44px;
   padding-inline: 10px;
-  border-radius: 6px;
+  border-radius: var(--radius-control);
   color: var(--text-secondary);
   text-decoration: none;
 }
 .hub-index a:hover, .hub-index a:focus-visible {
-  background: var(--bg-subtle);
+  background: var(--selected-bg);
   color: var(--brand-hover);
 }
 .learn-content .tutorials {
@@ -41,7 +42,7 @@
 .learn-content .tutorial-switch button {
   padding: 4px 10px;
   border: 1px solid var(--border-color);
-  border-radius: 6px;
+  border-radius: var(--radius-control);
   cursor: pointer;
 }
 .learn-content .tutorial-switch button[aria-pressed=true] { color: var(--on-brand); }
@@ -66,15 +67,28 @@
   gap: 8px;
   padding: clamp(14px, 2.5vw, 24px);
   border: 1px solid var(--border-color);
-  border-radius: 8px;
+  border-radius: var(--radius-panel);
   background: var(--bg-surface);
 }
+.hub-card:focus-within { border-color: var(--control-border); }
 .hub-card h3, .hub-card p { margin: 0; }
+.hub-card h3 { overflow-wrap: break-word; min-width: 0; }
 .hub-card p { color: var(--text-secondary); }
 .hub-card a, .hub-section-heading > a { width: fit-content; font-weight: 600; }
+@media (max-width: 950px) {
+  .learn-content .tutorial-layout { grid-template-columns: minmax(0, 1fr); }
+  .learn-content .tutorial-nav { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .learn-content .tutorial-nav button { font-size: 13px; padding-inline: 10px; }
+}
 @media (max-width: 760px) {
   .learn-layout { grid-template-columns: 1fr; padding-top: 14px; }
   .hub-index { position: static; grid-template-columns: repeat(2, minmax(0, 1fr)); border-right: 0; padding: 0; }
+}
+@media (max-width: 420px) {
+  .learn-content .tutorial-nav { grid-template-columns: minmax(0,1fr); }
+}
+@media (max-width: 360px) {
+  .hub-index { grid-template-columns: minmax(0,1fr); }
 }
 @media (max-width: 540px) {
   .hub-cards { grid-template-columns: 1fr; }
