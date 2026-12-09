@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "as_of": "2026-11-13",
-  "catalog_count": 285,
-  "qa_count": 1140,
-  "catalog_fingerprint": "a87e970b7a8e2cec4da8be909e2038166f447852a1ef5b7e1d30bdae689ba09b",
+  "catalog_count": 290,
+  "qa_count": 1160,
+  "catalog_fingerprint": "31e143fe82dde6d8f420bb1cf8cdaae742f7b38de7736c3402e87f1ce79e172b",
   "static_extension": true,
   "evidence_level": "curated_metadata",
   "entries": [
@@ -18243,6 +18243,326 @@
           ],
           "source_urls": [
             "https://doi.org/10.1103/1n3w-5q5n"
+          ]
+        }
+      ]
+    },
+    {
+      "paper_id": "liao2026_drx_transport",
+      "doi": "10.1038/s41467-026-79420-w",
+      "title": "Percolation and site energy distribution jointly control Li+ transport in disordered rocksalt positive electrodes",
+      "title_zh": "渗流连通性与位能分布协同调控无序岩盐正极中的锂离子输运",
+      "qa_ids": [
+        "liao2026_drx_transport:overview",
+        "liao2026_drx_transport:methods",
+        "liao2026_drx_transport:limitations",
+        "liao2026_drx_transport:reading"
+      ],
+      "qas": [
+        {
+          "id": "liao2026_drx_transport:overview",
+          "intent": "overview",
+          "question": "这篇论文在目录中的定位和主题是什么？",
+          "answer": "目录定位：比较同一材料族中几何渗流和能量可达性，区分模拟描述符与实测容量。。元数据摘要：结合主动学习微调的机器学习势、团簇展开蒙特卡洛和实验，绘制 Li–Mn–Ti–O 的组成设计图。阳离子无序提高几何连通性，也会拓宽锂位能分布。综合两者的指标帮助筛出高容量正极。。",
+          "source_fields": [
+            "role",
+            "summary"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1038/s41467-026-79420-w"
+          ]
+        },
+        {
+          "id": "liao2026_drx_transport:methods",
+          "intent": "methods",
+          "question": "目录记录了哪些方法或工具？",
+          "answer": "目录列出的方法/工具标签：DFT、CI-NEB、AIMD、MLIP、SevenNet、CHGNet、MACE、Monte Carlo、主动学习、活性学习、高通量计算、VASP。",
+          "source_fields": [
+            "methods"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1038/s41467-026-79420-w"
+          ]
+        },
+        {
+          "id": "liao2026_drx_transport:limitations",
+          "intent": "limitations",
+          "question": "从公开元数据看，这篇论文有哪些范围限制或需要核对之处？",
+          "answer": "范围提示：组成图及位能阈值在所研究的 Li–Mn–Ti–O 体系中验证。正文与致谢没有写明超算名称、机时或节点数。294 和 316 mAh/g 分别来自成分筛选与相结构调控两个实验系列。",
+          "source_fields": [
+            "scope_note"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1038/s41467-026-79420-w"
+          ]
+        },
+        {
+          "id": "liao2026_drx_transport:reading",
+          "intent": "reading",
+          "question": "这篇论文在学习路线中应如何阅读，为什么？",
+          "answer": "阅读路线：前沿。理由：先用作者归档的构型重算图 3 或图 5 的渗流比例，再用作者提供的源数据对照位能阈值。",
+          "source_fields": [
+            "learning_route.stage",
+            "learning_route.rationale"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1038/s41467-026-79420-w"
+          ]
+        }
+      ]
+    },
+    {
+      "paper_id": "choi2026_he_electrolyte_screening",
+      "doi": "10.1038/s41524-026-02116-8",
+      "title": "Large-scale screening of high-entropy materials for superionic solid electrolytes",
+      "title_zh": "超离子导电高熵固态电解质的大规模筛选",
+      "qa_ids": [
+        "choi2026_he_electrolyte_screening:overview",
+        "choi2026_he_electrolyte_screening:methods",
+        "choi2026_he_electrolyte_screening:limitations",
+        "choi2026_he_electrolyte_screening:reading"
+      ],
+      "qas": [
+        {
+          "id": "choi2026_he_electrolyte_screening:overview",
+          "intent": "overview",
+          "question": "这篇论文在目录中的定位和主题是什么？",
+          "answer": "目录定位：对照从母体到候选的筛选漏斗，核对筛选阈值与最终输运预测的差异。。元数据摘要：从 93 个候选母体出发做迭代元素替换，得到 113,098 个高熵化合物，连用机器学习、DFT 和专门微调的 M3GNet 分子动力学筛到 8 个卤化物候选。。",
+          "source_fields": [
+            "role",
+            "summary"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1038/s41524-026-02116-8"
+          ]
+        },
+        {
+          "id": "choi2026_he_electrolyte_screening:methods",
+          "intent": "methods",
+          "question": "目录记录了哪些方法或工具？",
+          "answer": "目录列出的方法/工具标签：高通量计算、DFT、VASP、CHGNet、M3GNet、Molecular Dynamics、MLIP、NEB。",
+          "source_fields": [
+            "methods"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1038/s41524-026-02116-8"
+          ]
+        },
+        {
+          "id": "choi2026_he_electrolyte_screening:limitations",
+          "intent": "limitations",
+          "question": "从公开元数据看，这篇论文有哪些范围限制或需要核对之处？",
+          "answer": "范围提示：筛选受初始结构原型覆盖和微调势误差限制。表 1 的室温电导率是模拟预测，候选材料的合成和实测电导仍需验证。",
+          "source_fields": [
+            "scope_note"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1038/s41524-026-02116-8"
+          ]
+        },
+        {
+          "id": "choi2026_he_electrolyte_screening:reading",
+          "intent": "reading",
+          "question": "这篇论文在学习路线中应如何阅读，为什么？",
+          "answer": "阅读路线：前沿。理由：下载作者代码和微调数据，从表 1 的卤化物候选复核母体与候选的拟合差异。",
+          "source_fields": [
+            "learning_route.stage",
+            "learning_route.rationale"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1038/s41524-026-02116-8"
+          ]
+        }
+      ]
+    },
+    {
+      "paper_id": "thakur2026_pinball_screening",
+      "doi": "10.1039/d5ee07336g",
+      "title": "Novel fast Li-ion conductors for solid-state electrolytes from first-principles",
+      "title_zh": "从第一性原理高通量筛选新型固态电解质快锂离子导体",
+      "qa_ids": [
+        "thakur2026_pinball_screening:overview",
+        "thakur2026_pinball_screening:methods",
+        "thakur2026_pinball_screening:limitations",
+        "thakur2026_pinball_screening:reading"
+      ],
+      "qas": [
+        {
+          "id": "thakur2026_pinball_screening:overview",
+          "intent": "overview",
+          "question": "这篇论文在目录中的定位和主题是什么？",
+          "answer": "目录定位：展示从低成本动力学初筛到第一性原理动力学复核的可复用工作流。。元数据摘要：从超过 30,000 个实验已知含锂结构出发，先判别电子绝缘体，再以低成本 pinball 分子动力学估算扩散，最后用完整第一性原理动力学复核前排候选。。",
+          "source_fields": [
+            "role",
+            "summary"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1039/d5ee07336g"
+          ]
+        },
+        {
+          "id": "thakur2026_pinball_screening:methods",
+          "intent": "methods",
+          "question": "目录记录了哪些方法或工具？",
+          "answer": "目录列出的方法/工具标签：高通量计算、DFT、AIMD、Molecular Dynamics、Quantum ESPRESSO、AiiDA、pinball model。",
+          "source_fields": [
+            "methods"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1039/d5ee07336g"
+          ]
+        },
+        {
+          "id": "thakur2026_pinball_screening:limitations",
+          "intent": "limitations",
+          "question": "从公开元数据看，这篇论文有哪些范围限制或需要核对之处？",
+          "answer": "范围提示：Li₇NbO₆ 的室温电导是高温计算的外推。附件是作者公开稿，卡片数值也与期刊正文交叉核对。",
+          "source_fields": [
+            "scope_note"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1039/d5ee07336g"
+          ]
+        },
+        {
+          "id": "thakur2026_pinball_screening:reading",
+          "intent": "reading",
+          "question": "这篇论文在学习路线中应如何阅读，为什么？",
+          "answer": "阅读路线：前沿。理由：从原作者保存的结构和轨迹复核 Li₇NbO₆ 的 MSD，再按文中温度拟合比较 Arrhenius 估计。",
+          "source_fields": [
+            "learning_route.stage",
+            "learning_route.rationale"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1039/d5ee07336g"
+          ]
+        }
+      ]
+    },
+    {
+      "paper_id": "wang2026_teid",
+      "doi": "10.1038/s41524-026-02307-3",
+      "title": "Inverse design of functional materials: a case study in thermoelectrics",
+      "title_zh": "功能材料的逆向设计：以热电材料为例",
+      "qa_ids": [
+        "wang2026_teid:overview",
+        "wang2026_teid:methods",
+        "wang2026_teid:limitations",
+        "wang2026_teid:reading"
+      ],
+      "qas": [
+        {
+          "id": "wang2026_teid:overview",
+          "intent": "overview",
+          "question": "这篇论文在目录中的定位和主题是什么？",
+          "answer": "目录定位：检验生成式晶体设计是否通过独立结构松弛、稳定性和输运计算。。元数据摘要：用 MatHub-3d 训练晶体生成模型，产生 6,400 个结构。经机器学习稳定性过滤和自动 DFT 筛选后，对入围者做声子与输运计算，得到四个预测动态稳定的热电候选。。",
+          "source_fields": [
+            "role",
+            "summary"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1038/s41524-026-02307-3"
+          ]
+        },
+        {
+          "id": "wang2026_teid:methods",
+          "intent": "methods",
+          "question": "目录记录了哪些方法或工具？",
+          "answer": "目录列出的方法/工具标签：高通量计算、DFT、VASP、AIMD、M3GNet、MEGNet、Boltzmann transport、晶体扩散变分自编码器。",
+          "source_fields": [
+            "methods"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1038/s41524-026-02307-3"
+          ]
+        },
+        {
+          "id": "wang2026_teid:limitations",
+          "intent": "limitations",
+          "question": "从公开元数据看，这篇论文有哪些范围限制或需要核对之处？",
+          "answer": "范围提示：此研究以热电性能为目标，属于跨材料体系的方法参照。预测 ZT 依赖温度与载流子条件，论文未用合成实测验证。",
+          "source_fields": [
+            "scope_note"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1038/s41524-026-02307-3"
+          ]
+        },
+        {
+          "id": "wang2026_teid:reading",
+          "intent": "reading",
+          "question": "这篇论文在学习路线中应如何阅读，为什么？",
+          "answer": "阅读路线：前沿。理由：从作者公开的结构集合重做筛选漏斗，复核最终候选的声子虚频与输运条件。",
+          "source_fields": [
+            "learning_route.stage",
+            "learning_route.rationale"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1038/s41524-026-02307-3"
+          ]
+        }
+      ]
+    },
+    {
+      "paper_id": "huang2026_ht_ducklake",
+      "doi": "10.1038/s41467-026-78223-3",
+      "title": "Trillion-scale integrated framework for high-throughput materials databases and seamless sharing",
+      "title_zh": "面向高通量材料数据库与共享的万亿级一体化框架",
+      "qa_ids": [
+        "huang2026_ht_ducklake:overview",
+        "huang2026_ht_ducklake:methods",
+        "huang2026_ht_ducklake:limitations",
+        "huang2026_ht_ducklake:reading"
+      ],
+      "qas": [
+        {
+          "id": "huang2026_ht_ducklake:overview",
+          "intent": "overview",
+          "question": "这篇论文在目录中的定位和主题是什么？",
+          "answer": "目录定位：展示高通量材料项目在候选规模较大时的任务分发、批处理和共享方法。。元数据摘要：把经验描述符生成、机器学习塑性预测与数据共享接到同一分布式架构。用超过 500 亿种高熵合金组成检验数据处理规模，同时用单个合金家族对比计算效率。。",
+          "source_fields": [
+            "role",
+            "summary"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1038/s41467-026-78223-3"
+          ]
+        },
+        {
+          "id": "huang2026_ht_ducklake:methods",
+          "intent": "methods",
+          "question": "目录记录了哪些方法或工具？",
+          "answer": "目录列出的方法/工具标签：高通量计算、Distributed computing、机器学习、DuckLake、Redis、Docker、Parquet。",
+          "source_fields": [
+            "methods"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1038/s41467-026-78223-3"
+          ]
+        },
+        {
+          "id": "huang2026_ht_ducklake:limitations",
+          "intent": "limitations",
+          "question": "从公开元数据看，这篇论文有哪些范围限制或需要核对之处？",
+          "answer": "范围提示：规模指组成、经验描述符和模型预测，不能等同于同等次数的 DFT 或实验。时间和内存来自指定集群与单一家族的对照测试。",
+          "source_fields": [
+            "scope_note"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1038/s41467-026-78223-3"
+          ]
+        },
+        {
+          "id": "huang2026_ht_ducklake:reading",
+          "intent": "reading",
+          "question": "这篇论文在学习路线中应如何阅读，为什么？",
+          "answer": "阅读路线：前沿。理由：从作者仓库给的小规模任务起步，检查成功率、吞吐、峰值占用和数据库分区。",
+          "source_fields": [
+            "learning_route.stage",
+            "learning_route.rationale"
+          ],
+          "source_urls": [
+            "https://doi.org/10.1038/s41467-026-78223-3"
           ]
         }
       ]

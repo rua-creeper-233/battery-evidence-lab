@@ -1,21 +1,21 @@
 # Project status
 
-As of 2026-11-21. Generated deterministically by `update_project_status.py`.
+As of 2026-12-09. Generated deterministically by `update_project_status.py`.
 
 | Metric | Count |
 |---|---:|
-| Curated papers (unique DOI) | 285 |
-| Papers from 2023 onward | 167 |
+| Curated papers (unique DOI) | 290 |
+| Papers from 2023 onward | 172 |
 | Web of Science records | 16 |
 | Training rows | 1323 |
 | Validation rows | 195 |
 | Test rows | 185 |
 
-Structured paper insights: 57 cards, including 33 with conditions or hypotheses.
+Structured paper insights: 62 cards, including 38 with conditions or hypotheses.
 
 Research knowledge cards: 40; references 17 catalog papers.
 
-Static reading guide: 285 papers and 1140 rows, built from public catalog metadata.
+Static reading guide: 290 papers and 1160 rows, built from public catalog metadata.
 
 No model retraining was performed for this release. Source-group splits keep a DOI and its connected records together.
 

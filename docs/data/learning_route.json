@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-21",
+  "as_of": "2026-12-09",
   "policy": "baseline 是科研中反复查验的常备参考。每篇论文有唯一主阶段，也可被多个专题引用；实验与验证按研究主张选择。",
   "evidence_basis": "按题名、方法记录和人工摘要安排阅读顺序。",
   "stages": [
@@ -866,7 +866,12 @@
         "he2026_argyrodite_li_mlmd",
         "burov2026_ga_llzo_transfer",
         "yin2026_concentrated_edl",
-        "koester2026_naco2_phase_dynamics"
+        "koester2026_naco2_phase_dynamics",
+        "liao2026_drx_transport",
+        "choi2026_he_electrolyte_screening",
+        "thakur2026_pinball_screening",
+        "wang2026_teid",
+        "huang2026_ht_ducklake"
       ]
     }
   ],
@@ -967,7 +972,10 @@
         "hargreaves2023_lithium_sse_conductivity_database",
         "lian2025_chgnet_neb",
         "he2026_argyrodite_li_mlmd",
-        "burov2026_ga_llzo_transfer"
+        "burov2026_ga_llzo_transfer",
+        "liao2026_drx_transport",
+        "choi2026_he_electrolyte_screening",
+        "thakur2026_pinball_screening"
       ]
     },
     {
@@ -1295,7 +1303,8 @@
         "cn_zhong2021_rare_earth_lfp",
         "cn_wang2022_ligand_field",
         "nguyen2025_libo2_vacancy_coatings",
-        "koester2026_naco2_phase_dynamics"
+        "koester2026_naco2_phase_dynamics",
+        "liao2026_drx_transport"
       ]
     },
     {
@@ -1404,7 +1413,12 @@
         "chemrxiv_15009216",
         "nakamura2026_open_electrolyte_database",
         "hargreaves2023_lithium_sse_conductivity_database",
-        "lian2025_chgnet_neb"
+        "lian2025_chgnet_neb",
+        "liao2026_drx_transport",
+        "choi2026_he_electrolyte_screening",
+        "thakur2026_pinball_screening",
+        "wang2026_teid",
+        "huang2026_ht_ducklake"
       ]
     },
     {
@@ -1702,7 +1716,10 @@
         "cn_10_19799_j_cnki_2095-4239_2022_0051",
         "cn_aps2026_ml_dft",
         "cn_xu2024_big_data_design",
-        "yang2026_aris_autonomous_research_harness"
+        "yang2026_aris_autonomous_research_harness",
+        "thakur2026_pinball_screening",
+        "wang2026_teid",
+        "huang2026_ht_ducklake"
       ]
     }
   ],
@@ -3511,6 +3528,48 @@
         "cathodes_defects_and_redox"
       ],
       "rationale": "先用同一 Na 含量核对静态层滑移路径与动态时间尺度，再按每段堆叠拟合 MSD，不对整条跨相轨迹使用单一斜率。"
+    },
+    "liao2026_drx_transport": {
+      "stage": "frontier",
+      "frontiers": [
+        "cathodes_defects_and_redox",
+        "mlip_transport_and_sse",
+        "ai_screening_and_uq"
+      ],
+      "rationale": "先用作者归档的构型重算图 3 或图 5 的渗流比例，再用作者提供的源数据对照位能阈值。"
+    },
+    "choi2026_he_electrolyte_screening": {
+      "stage": "frontier",
+      "frontiers": [
+        "mlip_transport_and_sse",
+        "ai_screening_and_uq"
+      ],
+      "rationale": "下载作者代码和微调数据，从表 1 的卤化物候选复核母体与候选的拟合差异。"
+    },
+    "thakur2026_pinball_screening": {
+      "stage": "frontier",
+      "frontiers": [
+        "mlip_transport_and_sse",
+        "ai_screening_and_uq",
+        "autonomous_workflows"
+      ],
+      "rationale": "从原作者保存的结构和轨迹复核 Li₇NbO₆ 的 MSD，再按文中温度拟合比较 Arrhenius 估计。"
+    },
+    "wang2026_teid": {
+      "stage": "frontier",
+      "frontiers": [
+        "ai_screening_and_uq",
+        "autonomous_workflows"
+      ],
+      "rationale": "从作者公开的结构集合重做筛选漏斗，复核最终候选的声子虚频与输运条件。"
+    },
+    "huang2026_ht_ducklake": {
+      "stage": "frontier",
+      "frontiers": [
+        "ai_screening_and_uq",
+        "autonomous_workflows"
+      ],
+      "rationale": "从作者仓库给的小规模任务起步，检查成功率、吞吐、峰值占用和数据库分区。"
     }
   },
   "candidates": [],

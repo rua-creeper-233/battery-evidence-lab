@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-10-19",
+  "as_of": "2026-12-09",
   "topics": [
     {
       "id": "reviews",
@@ -885,6 +885,33 @@
       "why_read": "介绍低成本预筛到高精度验证的多精度材料发现流程，结合ML势和数据工具箱讨论固态电池材料设计。",
       "practice": "把候选生成、BV/ML初筛、DFT/NEB复核和AIMD验证画成一张有淘汰条件的流程图，逐项注明成本和误差来源。",
       "caution": "文中模型和工具有不同数据与任务边界；例如BV标签训练的迁移势垒模型不能直接当作DFT精度证明。讨论AI流程不等于已建成自主实验agent。"
+    },
+    {
+      "id": "domestic_liao2026_drx_transport",
+      "paper_id": "liao2026_drx_transport",
+      "category": "team_english",
+      "topic": "electrode_screening",
+      "authors_basis": [
+        {
+          "name": "Junhong Liao",
+          "role": "first",
+          "institution": "清华大学深圳国际研究生院材料研究院",
+          "region": "中国内地",
+          "source_url": "https://www.nature.com/articles/s41467-026-79420-w_reference.pdf",
+          "locator": "出版社 Article in Press PDF p. 1 及通讯作者说明"
+        },
+        {
+          "name": "Tingzheng Hou",
+          "role": "corresponding",
+          "institution": "清华大学深圳国际研究生院材料研究院",
+          "region": "中国内地",
+          "source_url": "https://www.nature.com/articles/s41467-026-79420-w_reference.pdf",
+          "locator": "出版社 Article in Press PDF p. 1 及通讯作者说明"
+        }
+      ],
+      "why_read": "比较同一材料族中几何渗流和能量可达性，区分模拟描述符与实测容量。",
+      "practice": "先用作者归档的构型重算图 3 或图 5 的渗流比例，再用作者提供的源数据对照位能阈值。",
+      "caution": "组成图及位能阈值在所研究的 Li–Mn–Ti–O 体系中验证。正文与致谢没有写明超算名称、机时或节点数。294 和 316 mAh/g 分别来自成分筛选与相结构调控两个实验系列。"
     }
   ]
 }

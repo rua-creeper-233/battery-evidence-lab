@@ -21912,5 +21912,633 @@
     "article_number": "134101",
     "functional": "VASP PAW/PBE，含 D2 色散校正",
     "force_field": "针对 NaₓCoO₂ 拟合的两体 Coulomb–Buckingham 势"
+  },
+  {
+    "id": "liao2026_drx_transport",
+    "title": "Percolation and site energy distribution jointly control Li+ transport in disordered rocksalt positive electrodes",
+    "authors": [
+      "Junhong Liao",
+      "Zihui Li",
+      "Hao Chen",
+      "Yaoshu Xie",
+      "Ziyi Man",
+      "Shendong Tan",
+      "Yiyang Qu",
+      "Shixi Zhao",
+      "Zhengyan Lun",
+      "Tingzheng Hou"
+    ],
+    "year": 2026,
+    "journal": "Nature Communications",
+    "document_type": "Article",
+    "doi": "10.1038/s41467-026-79420-w",
+    "url": "https://doi.org/10.1038/s41467-026-79420-w",
+    "role": "比较同一材料族中几何渗流和能量可达性，区分模拟描述符与实测容量。",
+    "systems": [
+      "Li–Mn–Ti–O 无序岩盐正极（DRX）",
+      "Li₁.₃Mn₀.₄Ti₀.₃O₂",
+      "部分无序尖晶石型 PDS-Mn85"
+    ],
+    "methods": [
+      "DFT",
+      "CI-NEB",
+      "AIMD",
+      "MLIP",
+      "SevenNet",
+      "CHGNet",
+      "MACE",
+      "Monte Carlo",
+      "主动学习",
+      "活性学习",
+      "高通量计算",
+      "VASP"
+    ],
+    "properties": [
+      "几何与位能修正的有效渗流",
+      "Li 位能分布",
+      "扩散活化能",
+      "放电比容量"
+    ],
+    "tags_zh": [
+      "正极",
+      "高通量计算",
+      "无序岩盐",
+      "渗流",
+      "短程有序"
+    ],
+    "summary": "结合主动学习微调的机器学习势、团簇展开蒙特卡洛和实验，绘制 Li–Mn–Ti–O 的组成设计图。阳离子无序提高几何连通性，也会拓宽锂位能分布。综合两者的指标帮助筛出高容量正极。",
+    "scope_note": "组成图及位能阈值在所研究的 Li–Mn–Ti–O 体系中验证。正文与致谢没有写明超算名称、机时或节点数。294 和 316 mAh/g 分别来自成分筛选与相结构调控两个实验系列。",
+    "collection": "recent_verified_20261209",
+    "difficulty": "advanced",
+    "online_date": "2026-11-13",
+    "online_date_precision": "day",
+    "publication_status": "article_in_press",
+    "region": "domestic",
+    "protocol_steps": [
+      "VASP 6.4.2 采用 PAW/PBE+U 和 520 eV 平面波截断，主动学习完成后得到 56,500 个 Li–Mn–Ti–O 构型。",
+      "在 DFT 和 AIMD 标注上以委员会不确定性做主动学习，比较 CHGNet、MACE 与 SevenNet，选微调 SevenNet 用于后续。",
+      "团簇展开蒙特卡洛使用 480 原子超胞，20,000 步热化与 100,000 步生产，每个成分分析 100 个构型。"
+    ],
+    "resources": [
+      {
+        "label": "出版社 Article in Press 全文",
+        "url": "https://www.nature.com/articles/s41467-026-79420-w_reference.pdf"
+      },
+      {
+        "label": "作者工作流、构型与图表源数据",
+        "url": "https://doi.org/10.5281/zenodo.22089111"
+      },
+      {
+        "label": "作者分析代码版本",
+        "url": "https://doi.org/10.5281/zenodo.22080611"
+      },
+      {
+        "label": "作者计算和分析代码",
+        "url": "https://github.com/Liaojh123/DRX-LiTransport"
+      }
+    ],
+    "verification": {
+      "doi": "verified_bibliographic_identity_2026-12-09",
+      "publisher": "citation_metadata_checked",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-79420-w",
+        "https://www.nature.com/articles/s41467-026-79420-w_reference.pdf"
+      ],
+      "verified_at": "2026-12-09"
+    },
+    "evidence_card": {
+      "metrics": [
+        {
+          "label": "实验放电比容量",
+          "value": 294,
+          "unit": "mAh/g",
+          "conditions": "Li₁.₃Mn₀.₄Ti₀.₃O₂，25 ± 0.5 °C，1.5–4.8 V，20 mA/g",
+          "comparison": "同组成系列的另外两组为 274 与 264 mAh/g",
+          "source": "https://www.nature.com/articles/s41467-026-79420-w_reference.pdf#page=7",
+          "locator": "Article in Press PDF p. 7，图 5"
+        },
+        {
+          "label": "PDS-Mn85 初始放电比容量",
+          "value": 316,
+          "unit": "mAh/g",
+          "conditions": "相结构调控系列，25 ± 0.5 °C，1.5–4.8 V，20 mA/g",
+          "comparison": "同系列 DRX-Mn85 为 135 mAh/g",
+          "source": "https://www.nature.com/articles/s41467-026-79420-w_reference.pdf#page=7",
+          "locator": "Article in Press PDF pp. 7–8，图 6"
+        },
+        {
+          "label": "主动学习后 LMTO 标注数据集规模",
+          "value": 56500,
+          "unit": "个构型",
+          "conditions": "无序岩盐、尖晶石与正交相的 Li–Mn–Ti–O 构型，DFT 松弛及短 AIMD 构型采样",
+          "comparison": "含 40,680 训练、10,170 验证和 5,650 独立评估构型，非独立材料数",
+          "source": "https://www.nature.com/articles/s41467-026-79420-w_reference.pdf#page=9",
+          "locator": "Article in Press PDF p. 9，Dataset construction"
+        },
+        {
+          "label": "微调 SevenNet 的 Li 位能 MAE",
+          "value": 0.06,
+          "unit": "eV",
+          "conditions": "Li–Mn–Ti–O 的 DFT 对照，补充图 6",
+          "comparison": "微调前为 0.094 eV",
+          "source": "https://www.nature.com/articles/s41467-026-79420-w_reference.pdf#page=3",
+          "locator": "Article in Press PDF p. 3，图 2；补充图 6"
+        },
+        {
+          "label": "渗流分析每种组成的构型数",
+          "value": 100,
+          "unit": "个",
+          "conditions": "5×6×8 超胞，480 原子，团簇展开蒙特卡洛采样",
+          "comparison": "工作流采样规模",
+          "source": "https://www.nature.com/articles/s41467-026-79420-w_reference.pdf#page=10",
+          "locator": "Article in Press PDF p. 10，Methods"
+        }
+      ]
+    },
+    "relations": [],
+    "evidence": [
+      {
+        "claim": "Li₁.₃Mn₀.₄Ti₀.₃O₂ 的实测放电比容量为 294 mAh/g，邻近成分在同组实验中为 274 与 264 mAh/g。",
+        "basis": "Article in Press PDF p. 7，图 5",
+        "strength": "paper_reported"
+      }
+    ],
+    "functional": "VASP 6.4.2，PAW/PBE+U；Mn Ueff = 3.9 eV，Ti Ueff = 0 eV"
+  },
+  {
+    "id": "choi2026_he_electrolyte_screening",
+    "title": "Large-scale screening of high-entropy materials for superionic solid electrolytes",
+    "authors": [
+      "Junyoung Choi",
+      "Yousung Jung"
+    ],
+    "year": 2026,
+    "journal": "npj Computational Materials",
+    "document_type": "Article",
+    "doi": "10.1038/s41524-026-02116-8",
+    "url": "https://doi.org/10.1038/s41524-026-02116-8",
+    "role": "对照从母体到候选的筛选漏斗，核对筛选阈值与最终输运预测的差异。",
+    "systems": [
+      "高熵固态电解质",
+      "Li₃(La,Y)(I,Br,Cl)₆",
+      "Li₃ErBr₆ 和 Li₃ErCl₆ 结构原型"
+    ],
+    "methods": [
+      "高通量计算",
+      "DFT",
+      "VASP",
+      "CHGNet",
+      "M3GNet",
+      "Molecular Dynamics",
+      "MLIP",
+      "NEB"
+    ],
+    "properties": [
+      "离子电导率",
+      "迁移活化能",
+      "热力学和电化学稳定性"
+    ],
+    "tags_zh": [
+      "固态电解质",
+      "高通量计算",
+      "高熵卤化物",
+      "离子输运"
+    ],
+    "summary": "从 93 个候选母体出发做迭代元素替换，得到 113,098 个高熵化合物，连用机器学习、DFT 和专门微调的 M3GNet 分子动力学筛到 8 个卤化物候选。",
+    "scope_note": "筛选受初始结构原型覆盖和微调势误差限制。表 1 的室温电导率是模拟预测，候选材料的合成和实测电导仍需验证。",
+    "collection": "recent_verified_20261209",
+    "difficulty": "advanced",
+    "online_date": "2026-05-22",
+    "online_date_precision": "day",
+    "publication_status": "version_of_record",
+    "region": "international",
+    "protocol_steps": [
+      "分层使用机器学习过滤、DFT 复筛和微调 M3GNet 分子动力学。",
+      "M3GNet 分子动力学采用 Nosé–Hoover 控温，时间步长 2 fs。"
+    ],
+    "resources": [
+      {
+        "label": "出版社正式版 PDF",
+        "url": "https://www.nature.com/articles/s41524-026-02116-8.pdf"
+      },
+      {
+        "label": "作者筛选代码及微调数据",
+        "url": "https://github.com/snu-micc/HE_SE_screening"
+      }
+    ],
+    "verification": {
+      "doi": "verified_bibliographic_identity_2026-12-09",
+      "publisher": "citation_metadata_checked",
+      "sources": [
+        "https://doi.org/10.1038/s41524-026-02116-8",
+        "https://www.nature.com/articles/s41524-026-02116-8.pdf"
+      ],
+      "verified_at": "2026-12-09"
+    },
+    "evidence_card": {
+      "metrics": [
+        {
+          "label": "高熵筛选候选规模",
+          "value": 113098,
+          "unit": "个",
+          "conditions": "以 93 个初始原型进行迭代元素替换和筛选",
+          "comparison": "约束后覆盖 65 个原型",
+          "source": "https://www.nature.com/articles/s41524-026-02116-8.pdf#page=2",
+          "locator": "PDF p. 2，Generation of candidates"
+        },
+        {
+          "label": "完成模拟复核的卤化物候选",
+          "value": 8,
+          "unit": "个",
+          "conditions": "最终候选经微调 M3GNet MD 验证",
+          "comparison": "仍需实验",
+          "source": "https://www.nature.com/articles/s41524-026-02116-8.pdf#page=1",
+          "locator": "PDF p. 1，摘要与筛选概述；p. 2，图 1"
+        },
+        {
+          "label": "Li₃(La,Y)(I,Br,Cl)₆ 室温离子电导率",
+          "value": 63.48,
+          "unit": "mS/cm",
+          "conditions": "微调 M3GNet MD 所得室温估计",
+          "comparison": "表 1 所列母体 Li₃ErBr₆ 为 1.62 mS/cm",
+          "source": "https://www.nature.com/articles/s41524-026-02116-8.pdf#page=5",
+          "locator": "PDF p. 5，表 1"
+        }
+      ]
+    },
+    "relations": [],
+    "volume": "12",
+    "article_number": "187",
+    "evidence": [
+      {
+        "claim": "代表候选 Li₃(La,Y)(I,Br,Cl)₆ 的室温电导预测为 63.48 mS/cm，表 1 给出母体基准。",
+        "basis": "PDF p. 5，表 1",
+        "strength": "paper_reported"
+      }
+    ]
+  },
+  {
+    "id": "thakur2026_pinball_screening",
+    "title": "Novel fast Li-ion conductors for solid-state electrolytes from first-principles",
+    "authors": [
+      "Tushar Singh Thakur",
+      "Loris Ercole",
+      "Nicola Marzari"
+    ],
+    "year": 2026,
+    "journal": "Energy & Environmental Science",
+    "document_type": "Article",
+    "doi": "10.1039/d5ee07336g",
+    "url": "https://doi.org/10.1039/d5ee07336g",
+    "role": "展示从低成本动力学初筛到第一性原理动力学复核的可复用工作流。",
+    "systems": [
+      "已报道的含 Li 无机晶体结构",
+      "Li₇NbO₆",
+      "无机卤化物等候选"
+    ],
+    "methods": [
+      "高通量计算",
+      "DFT",
+      "AIMD",
+      "Molecular Dynamics",
+      "Quantum ESPRESSO",
+      "AiiDA",
+      "pinball model"
+    ],
+    "properties": [
+      "Li⁺ 电导率",
+      "扩散活化能",
+      "电子带隙"
+    ],
+    "tags_zh": [
+      "固态电解质",
+      "高通量计算",
+      "第一性原理",
+      "离子输运"
+    ],
+    "summary": "从超过 30,000 个实验已知含锂结构出发，先判别电子绝缘体，再以低成本 pinball 分子动力学估算扩散，最后用完整第一性原理动力学复核前排候选。",
+    "scope_note": "Li₇NbO₆ 的室温电导是高温计算的外推。附件是作者公开稿，卡片数值也与期刊正文交叉核对。",
+    "collection": "recent_verified_20261209",
+    "difficulty": "advanced",
+    "online_date": "2026-04-22",
+    "online_date_precision": "day",
+    "publication_status": "version_of_record",
+    "region": "international",
+    "protocol_steps": [
+      "以 pinball 势冻结宿主简化扩散初筛，再用第一性原理动力学复核入围结构。",
+      "Li₇NbO₆ 的直接模拟值分别来自 500、750 与 1000 K。"
+    ],
+    "resources": [
+      {
+        "label": "作者预印本 arXiv:2601.03151v1",
+        "url": "https://arxiv.org/pdf/2601.03151v1"
+      },
+      {
+        "label": "出版社正式版",
+        "url": "https://pubs.rsc.org/en/content/articlelanding/2026/ee/d5ee07336g"
+      },
+      {
+        "label": "出版社正文 PDF",
+        "url": "https://pubs.rsc.org/en/content/articlepdf/2026/ee/d5ee07336g"
+      },
+      {
+        "label": "Materials Cloud 结构与轨迹",
+        "url": "https://doi.org/10.24435/materialscloud:xm-46"
+      },
+      {
+        "label": "AiiDA-flipper 工作流",
+        "url": "https://github.com/epfl-theos/aiida-flipper"
+      }
+    ],
+    "verification": {
+      "doi": "verified_bibliographic_identity_2026-12-09",
+      "publisher": "citation_metadata_checked",
+      "sources": [
+        "https://doi.org/10.1039/d5ee07336g",
+        "https://arxiv.org/pdf/2601.03151v1"
+      ],
+      "verified_at": "2026-12-09"
+    },
+    "evidence_card": {
+      "metrics": [
+        {
+          "label": "起始结构数量",
+          "value": "超过 30,000",
+          "unit": "个",
+          "conditions": "COD、ICSD、MPDS 收录的已知含 Li 实验结构",
+          "comparison": "随后用电子绝缘性与 pinball MD 逐层筛选",
+          "source": "https://arxiv.org/pdf/2601.03151v1",
+          "locator": "arXiv v1 PDF pp. 4–5，筛选流程与图 3"
+        },
+        {
+          "label": "Li₇NbO₆ 的 500 K 离子电导率",
+          "value": 77,
+          "unit": "mS/cm",
+          "conditions": "完整第一性原理分子动力学，500 K",
+          "comparison": "同表的 750 K 和 1000 K 分别为 288 和 418 mS/cm",
+          "source": "https://arxiv.org/pdf/2601.03151v1",
+          "locator": "arXiv v1 PDF p. 12，表 3、§3.2.4.1；期刊印刷页 3225，表 3"
+        },
+        {
+          "label": "Li₇NbO₆ 扩散活化能",
+          "value": 0.21,
+          "unit": "eV",
+          "conditions": "对多个温度下 FPMD 输运结果拟合",
+          "comparison": "室温电导估计约 5 mS/cm",
+          "source": "https://arxiv.org/pdf/2601.03151v1",
+          "locator": "arXiv v1 PDF p. 12，表 3、§3.2.4.1；期刊印刷页 3225，表 3"
+        }
+      ]
+    },
+    "relations": [],
+    "volume": "19",
+    "pages": "3214–3235",
+    "evidence": [
+      {
+        "claim": "Li₇NbO₆ 计算活化能为 0.21 eV，室温电导估计约 5 mS/cm。",
+        "basis": "arXiv v1 PDF p. 12，表 3、§3.2.4.1；期刊印刷页 3225，表 3",
+        "strength": "paper_reported"
+      }
+    ]
+  },
+  {
+    "id": "wang2026_teid",
+    "title": "Inverse design of functional materials: a case study in thermoelectrics",
+    "authors": [
+      "Xiangdong Wang",
+      "Jialin Ji",
+      "Yasong Wu",
+      "Xinru Bi",
+      "Hang Xiao",
+      "Lu Liu",
+      "Jinyang Xi",
+      "Lili Xi",
+      "Jiong Yang"
+    ],
+    "year": 2026,
+    "journal": "npj Computational Materials",
+    "document_type": "Article",
+    "doi": "10.1038/s41524-026-02307-3",
+    "url": "https://doi.org/10.1038/s41524-026-02307-3",
+    "role": "检验生成式晶体设计是否通过独立结构松弛、稳定性和输运计算。",
+    "systems": [
+      "无机热电材料",
+      "Na₃CaP₃",
+      "Si₂Cu₃AgS₆"
+    ],
+    "methods": [
+      "高通量计算",
+      "DFT",
+      "VASP",
+      "AIMD",
+      "M3GNet",
+      "MEGNet",
+      "Boltzmann transport",
+      "晶体扩散变分自编码器"
+    ],
+    "properties": [
+      "动态稳定性",
+      "晶格热导率",
+      "热电优值 ZT"
+    ],
+    "tags_zh": [
+      "高通量计算",
+      "热电材料",
+      "逆向设计",
+      "多精度筛选"
+    ],
+    "summary": "用 MatHub-3d 训练晶体生成模型，产生 6,400 个结构。经机器学习稳定性过滤和自动 DFT 筛选后，对入围者做声子与输运计算，得到四个预测动态稳定的热电候选。",
+    "scope_note": "此研究以热电性能为目标，属于跨材料体系的方法参照。预测 ZT 依赖温度与载流子条件，论文未用合成实测验证。",
+    "collection": "recent_verified_20261209",
+    "difficulty": "advanced",
+    "online_date": "2026-08-31",
+    "online_date_precision": "day",
+    "publication_status": "article_in_press",
+    "region": "domestic",
+    "protocol_steps": [
+      "晶体扩散变分自编码器生成候选，再用 M3GNet/MEGNet、自动 DFT 和声子检查逐层筛选。",
+      "表 2 的 ZT 对应 700 K 的 n 型计算条件。"
+    ],
+    "resources": [
+      {
+        "label": "出版社 Article in Press 全文",
+        "url": "https://www.nature.com/articles/s41524-026-02307-3_reference.pdf"
+      },
+      {
+        "label": "作者 TEID 数据集",
+        "url": "https://github.com/wxd1872/TEID-dataset"
+      }
+    ],
+    "verification": {
+      "doi": "verified_bibliographic_identity_2026-12-09",
+      "publisher": "citation_metadata_checked",
+      "sources": [
+        "https://doi.org/10.1038/s41524-026-02307-3",
+        "https://www.nature.com/articles/s41524-026-02307-3_reference.pdf"
+      ],
+      "verified_at": "2026-12-09"
+    },
+    "evidence_card": {
+      "metrics": [
+        {
+          "label": "通过自动 DFT 松弛收敛的结构",
+          "value": 899,
+          "unit": "个",
+          "conditions": "从机器学习热力学筛选后 1,005 个条目开始进行 DFT 松弛",
+          "comparison": "初始生成 6,400 个结构",
+          "source": "https://www.nature.com/articles/s41524-026-02307-3_reference.pdf#page=2",
+          "locator": "Article in Press PDF pp. 2–4，图 1–2 与 Results"
+        },
+        {
+          "label": "Na₃CaP₃ 的预测 ZT",
+          "value": 1.59,
+          "unit": "",
+          "conditions": "700 K，n 型，表 2 对应的载流子条件",
+          "comparison": "计算结果",
+          "source": "https://www.nature.com/articles/s41524-026-02307-3_reference.pdf#page=6",
+          "locator": "Article in Press PDF p. 6，表 2"
+        },
+        {
+          "label": "Si₂Cu₃AgS₆ 的预测 ZT",
+          "value": 2.24,
+          "unit": "",
+          "conditions": "700 K，n 型，表 2 对应的载流子条件",
+          "comparison": "计算结果",
+          "source": "https://www.nature.com/articles/s41524-026-02307-3_reference.pdf#page=6",
+          "locator": "Article in Press PDF p. 6，表 2"
+        }
+      ]
+    },
+    "relations": [],
+    "evidence": [
+      {
+        "claim": "在 700 K，Na₃CaP₃ 与 Si₂Cu₃AgS₆ 的预测 ZT 分别为 1.59 与 2.24。",
+        "basis": "Article in Press PDF p. 6，表 2",
+        "strength": "paper_reported"
+      }
+    ]
+  },
+  {
+    "id": "huang2026_ht_ducklake",
+    "title": "Trillion-scale integrated framework for high-throughput materials databases and seamless sharing",
+    "authors": [
+      "Xiaoya Huang",
+      "Yu Liu",
+      "Shuo Shi",
+      "Yuanyuan Zhang",
+      "Zengzeng Liang",
+      "Miao Zhou",
+      "Hanwei Fu",
+      "Lei Zheng",
+      "Peng Kang"
+    ],
+    "year": 2026,
+    "journal": "Nature Communications",
+    "document_type": "Article",
+    "doi": "10.1038/s41467-026-78223-3",
+    "url": "https://doi.org/10.1038/s41467-026-78223-3",
+    "role": "展示高通量材料项目在候选规模较大时的任务分发、批处理和共享方法。",
+    "systems": [
+      "六元高熵合金（HEA）",
+      "分布式计算工作节点",
+      "DuckLake 与 Parquet 数据存储"
+    ],
+    "methods": [
+      "高通量计算",
+      "Distributed computing",
+      "机器学习",
+      "DuckLake",
+      "Redis",
+      "Docker",
+      "Parquet"
+    ],
+    "properties": [
+      "组成空间规模",
+      "特征数据规模",
+      "时间与内存"
+    ],
+    "tags_zh": [
+      "高通量计算",
+      "材料数据库",
+      "集群计算",
+      "高熵合金",
+      "数据基础设施"
+    ],
+    "summary": "把经验描述符生成、机器学习塑性预测与数据共享接到同一分布式架构。用超过 500 亿种高熵合金组成检验数据处理规模，同时用单个合金家族对比计算效率。",
+    "scope_note": "规模指组成、经验描述符和模型预测，不能等同于同等次数的 DFT 或实验。时间和内存来自指定集群与单一家族的对照测试。",
+    "collection": "recent_verified_20261209",
+    "difficulty": "advanced",
+    "online_date": "2026-10-07",
+    "online_date_precision": "day",
+    "publication_status": "version_of_record",
+    "region": "domestic",
+    "protocol_steps": [
+      "无状态计算节点通过任务队列分配工作，DuckLake 管理 Parquet 结果，按批写入适合查询的分区。",
+      "图 4 的框架对比在一个合金家族约 1,076 万种配比上完成。"
+    ],
+    "resources": [
+      {
+        "label": "出版社正式版 PDF",
+        "url": "https://www.nature.com/articles/s41467-026-78223-3.pdf"
+      },
+      {
+        "label": "作者运行框架",
+        "url": "https://github.com/Wolido/hea_ducklake"
+      },
+      {
+        "label": "作者数据和代码归档",
+        "url": "https://doi.org/10.5281/zenodo.22075211"
+      }
+    ],
+    "verification": {
+      "doi": "verified_bibliographic_identity_2026-12-09",
+      "publisher": "citation_metadata_checked",
+      "sources": [
+        "https://doi.org/10.1038/s41467-026-78223-3",
+        "https://www.nature.com/articles/s41467-026-78223-3.pdf"
+      ],
+      "verified_at": "2026-12-09"
+    },
+    "evidence_card": {
+      "metrics": [
+        {
+          "label": "高熵合金配比规模",
+          "value": "超过 500 亿",
+          "unit": "种",
+          "conditions": "5,005 个六元合金家族，每家族 10,762,647 种配比",
+          "comparison": "组成枚举，非逐一 DFT",
+          "source": "https://www.nature.com/articles/s41467-026-78223-3.pdf#page=3",
+          "locator": "PDF pp. 3–4，图 3 与材料数据库"
+        },
+        {
+          "label": "描述符数据量",
+          "value": "超过 10 万亿",
+          "unit": "个数值",
+          "conditions": "按组成计算经验描述符",
+          "comparison": "数据库条目数不是独立材料数",
+          "source": "https://www.nature.com/articles/s41467-026-78223-3.pdf#page=3",
+          "locator": "PDF pp. 3–4，图 3 与材料数据库"
+        },
+        {
+          "label": "单合金家族对照运行时间",
+          "value": 26.7,
+          "unit": "h",
+          "conditions": "图 4a 中的批处理配置，约 1,076 万种配比",
+          "comparison": "同时报告峰值内存 146.9 GB",
+          "source": "https://www.nature.com/articles/s41467-026-78223-3.pdf#page=4",
+          "locator": "PDF pp. 4–5，图 4a 与对照测试"
+        }
+      ]
+    },
+    "relations": [],
+    "volume": "17",
+    "article_number": "11401",
+    "evidence": [
+      {
+        "claim": "描述符数据库超过 10 万亿个数值。与实验对照的塑性模型预测是数据库中的另一类数据。",
+        "basis": "PDF pp. 3–4，图 3 与材料数据库",
+        "strength": "paper_reported"
+      }
+    ]
   }
 ]

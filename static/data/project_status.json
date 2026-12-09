@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-21",
-  "papers": 285,
-  "recent_2023_onward": 167,
+  "as_of": "2026-12-09",
+  "papers": 290,
+  "recent_2023_onward": 172,
   "publication_years": {
     "1964": 1,
     "1965": 1,
@@ -39,11 +39,11 @@
     "2023": 22,
     "2024": 43,
     "2025": 64,
-    "2026": 38
+    "2026": 43
   },
   "publication_types": {
     "Account": 1,
-    "Article": 84,
+    "Article": 89,
     "Commentary": 2,
     "Communication": 1,
     "Letter": 3,
@@ -62,14 +62,14 @@
   },
   "wos_records": 16,
   "tags": {
-    "DFT": 118,
-    "MD": 97,
+    "DFT": 122,
+    "MD": 101,
     "MS": 8,
-    "VASP": 38,
+    "VASP": 41,
     "方法论文": 69,
     "综述": 32,
     "观点": 6,
-    "进展论文": 216
+    "进展论文": 221
   },
   "datasets": {
     "train": {
@@ -117,8 +117,8 @@
   },
   "dataset_rows": 1703,
   "static_qa": {
-    "catalog_papers": 285,
-    "rows": 1140,
+    "catalog_papers": 290,
+    "rows": 1160,
     "evidence_level": "curated_metadata"
   },
   "research_knowledge": {
@@ -131,8 +131,8 @@
     "reference_papers": 17
   },
   "paper_insights": {
-    "cards": 57,
-    "condition_cards": 33
+    "cards": 62,
+    "condition_cards": 38
   },
   "training_smoke": null,
   "model_status": "Prepared QA datasets retained; no model retraining performed for this release.",

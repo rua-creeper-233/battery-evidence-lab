@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-21",
+  "as_of": "2026-12-09",
   "methodology": {
     "reference_title": "面向AI_for_Science的科技文献数据集体系构建研究——以有机太阳能电池领域为例",
     "reference_url": "https://link.cnki.net/urlid/10.1478.G2.20260303.1619.002",
@@ -5295,6 +5295,549 @@
           }
         ]
       }
+    },
+    "liao2026_drx_transport": {
+      "paper_id": "liao2026_drx_transport",
+      "doi": "10.1038/s41467-026-79420-w",
+      "sources": [
+        {
+          "id": "mechanism",
+          "url": "https://www.nature.com/articles/s41467-026-79420-w_reference.pdf#page=2",
+          "scope": "article",
+          "locator": "Article in Press PDF p. 2，图 1"
+        },
+        {
+          "id": "training",
+          "url": "https://www.nature.com/articles/s41467-026-79420-w_reference.pdf#page=3",
+          "scope": "article",
+          "locator": "Article in Press PDF p. 3，图 2；补充图 6"
+        },
+        {
+          "id": "design",
+          "url": "https://www.nature.com/articles/s41467-026-79420-w_reference.pdf#page=6",
+          "scope": "article",
+          "locator": "Article in Press PDF pp. 6–7，图 5"
+        },
+        {
+          "id": "validation",
+          "url": "https://www.nature.com/articles/s41467-026-79420-w_reference.pdf#page=7",
+          "scope": "article",
+          "locator": "Article in Press PDF p. 7，图 5"
+        },
+        {
+          "id": "phase",
+          "url": "https://www.nature.com/articles/s41467-026-79420-w_reference.pdf#page=7",
+          "scope": "article",
+          "locator": "Article in Press PDF pp. 7–8，图 6"
+        },
+        {
+          "id": "setup",
+          "url": "https://www.nature.com/articles/s41467-026-79420-w_reference.pdf#page=10",
+          "scope": "article",
+          "locator": "Article in Press PDF p. 10，Methods"
+        },
+        {
+          "id": "funding",
+          "url": "https://www.nature.com/articles/s41467-026-79420-w_reference.pdf#page=13",
+          "scope": "article",
+          "locator": "Article in Press PDF p. 13，Funding"
+        },
+        {
+          "id": "archive",
+          "url": "https://doi.org/10.5281/zenodo.22089111",
+          "scope": "author_code",
+          "locator": "作者工作流、构型与图表源数据"
+        },
+        {
+          "id": "code",
+          "url": "https://doi.org/10.5281/zenodo.22080611",
+          "scope": "author_code",
+          "locator": "作者分析代码版本"
+        },
+        {
+          "id": "dataset",
+          "url": "https://www.nature.com/articles/s41467-026-79420-w_reference.pdf#page=9",
+          "scope": "article",
+          "locator": "Article in Press PDF p. 9，Dataset construction / DFT calculations"
+        }
+      ],
+      "sections": {
+        "research_question": [
+          {
+            "text": "高几何连通性为何不总能转化为更快的长程 Li⁺ 扩散？",
+            "source_refs": [
+              "mechanism"
+            ],
+            "kind": "reading_guide"
+          }
+        ],
+        "systems": [
+          {
+            "text": "对比 Li–Mn–Ti–O 无序岩盐的组成空间和富锰体系的部分无序尖晶石。",
+            "source_refs": [
+              "design"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "methods": [
+          {
+            "text": "在 DFT 和 AIMD 标注上以委员会不确定性做主动学习，比较 CHGNet、MACE 与 SevenNet，选微调 SevenNet 用于后续。",
+            "source_refs": [
+              "training"
+            ],
+            "kind": "reported"
+          },
+          {
+            "text": "VASP 6.4.2 进行 PAW/PBE+U 计算。主动学习后共 56,500 个构型，5,650 个作独立评估，其余划为 40,680 个训练及 10,170 个验证构型。",
+            "source_refs": [
+              "dataset"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "conditions": [
+          {
+            "text": "团簇展开蒙特卡洛使用 480 原子超胞，20,000 步热化与 100,000 步生产，每个成分分析 100 个构型。",
+            "source_refs": [
+              "setup"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "findings": [
+          {
+            "text": "Li₁.₃Mn₀.₄Ti₀.₃O₂ 的实测放电比容量为 294 mAh/g，邻近成分在同组实验中为 274 与 264 mAh/g。",
+            "source_refs": [
+              "validation"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "limits": [
+          {
+            "text": "高温 MD 用 Arrhenius 拟合评价迁移趋势，容量来自实物电池实验，两类结论不能互作替代。",
+            "source_refs": [
+              "phase"
+            ],
+            "kind": "reading_guide"
+          },
+          {
+            "text": "正文和致谢没有披露所用超算名称、节点配置或总机时。",
+            "source_refs": [
+              "setup",
+              "funding"
+            ],
+            "kind": "reading_guide"
+          }
+        ],
+        "reproduction": [
+          {
+            "text": "先用作者归档的构型重算图 3 或图 5 的渗流比例，再用作者提供的源数据对照位能阈值。",
+            "source_refs": [
+              "archive"
+            ],
+            "kind": "reading_guide"
+          }
+        ]
+      },
+      "relations": []
+    },
+    "choi2026_he_electrolyte_screening": {
+      "paper_id": "choi2026_he_electrolyte_screening",
+      "doi": "10.1038/s41524-026-02116-8",
+      "sources": [
+        {
+          "id": "screen",
+          "url": "https://www.nature.com/articles/s41524-026-02116-8.pdf#page=1",
+          "scope": "article",
+          "locator": "PDF p. 1，摘要与筛选概述；p. 2，图 1"
+        },
+        {
+          "id": "generate",
+          "url": "https://www.nature.com/articles/s41524-026-02116-8.pdf#page=2",
+          "scope": "article",
+          "locator": "PDF p. 2，Generation of candidates"
+        },
+        {
+          "id": "table",
+          "url": "https://www.nature.com/articles/s41524-026-02116-8.pdf#page=5",
+          "scope": "article",
+          "locator": "PDF p. 5，表 1"
+        },
+        {
+          "id": "methods",
+          "url": "https://www.nature.com/articles/s41524-026-02116-8.pdf#page=7",
+          "scope": "article",
+          "locator": "PDF p. 7，Methods"
+        },
+        {
+          "id": "repo",
+          "url": "https://github.com/snu-micc/HE_SE_screening",
+          "scope": "author_code",
+          "locator": "作者筛选代码及微调数据"
+        }
+      ],
+      "sections": {
+        "research_question": [
+          {
+            "text": "在已知结构原型上引入多元素无序，哪些高熵替换能提升 Li⁺ 输运？",
+            "source_refs": [
+              "screen"
+            ],
+            "kind": "reading_guide"
+          }
+        ],
+        "systems": [
+          {
+            "text": "初始原型包含卤化物、氧化物等，最终卤化物候选来自 Li₃ErBr₆ 和 Li₃ErCl₆ 母体。",
+            "source_refs": [
+              "generate"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "methods": [
+          {
+            "text": "分层使用机器学习过滤、DFT 复筛和微调 M3GNet 分子动力学。",
+            "source_refs": [
+              "screen"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "conditions": [
+          {
+            "text": "M3GNet 分子动力学采用 Nosé–Hoover 控温，时间步长 2 fs。",
+            "source_refs": [
+              "methods"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "findings": [
+          {
+            "text": "代表候选 Li₃(La,Y)(I,Br,Cl)₆ 的室温电导预测为 63.48 mS/cm，表 1 给出母体基准。",
+            "source_refs": [
+              "table"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "limits": [
+          {
+            "text": "判断增益时保持相同的模型与电导定义，不能把预测的室温数值当成实测。",
+            "source_refs": [
+              "table"
+            ],
+            "kind": "reading_guide"
+          }
+        ],
+        "reproduction": [
+          {
+            "text": "下载作者代码和微调数据，从表 1 的卤化物候选复核母体与候选的拟合差异。",
+            "source_refs": [
+              "repo"
+            ],
+            "kind": "reading_guide"
+          }
+        ]
+      },
+      "relations": []
+    },
+    "thakur2026_pinball_screening": {
+      "paper_id": "thakur2026_pinball_screening",
+      "doi": "10.1039/d5ee07336g",
+      "sources": [
+        {
+          "id": "flow",
+          "url": "https://arxiv.org/pdf/2601.03151v1",
+          "scope": "article",
+          "locator": "arXiv v1 PDF pp. 4–5，筛选流程与图 3"
+        },
+        {
+          "id": "method",
+          "url": "https://arxiv.org/pdf/2601.03151v1",
+          "scope": "article",
+          "locator": "arXiv v1 PDF pp. 5–7，pinball 工作流与图 4"
+        },
+        {
+          "id": "table",
+          "url": "https://arxiv.org/pdf/2601.03151v1",
+          "scope": "article",
+          "locator": "arXiv v1 PDF p. 12，表 3、§3.2.4.1；期刊印刷页 3225，表 3"
+        },
+        {
+          "id": "data",
+          "url": "https://doi.org/10.24435/materialscloud:xm-46",
+          "scope": "author_code",
+          "locator": "Materials Cloud 结构与轨迹"
+        },
+        {
+          "id": "repo",
+          "url": "https://github.com/epfl-theos/aiida-flipper",
+          "scope": "author_code",
+          "locator": "AiiDA-flipper 工作流"
+        }
+      ],
+      "sections": {
+        "research_question": [
+          {
+            "text": "怎样从已有晶体结构中批量发现尚未作为固态电解质验证的快锂离子导体？",
+            "source_refs": [
+              "flow"
+            ],
+            "kind": "reading_guide"
+          }
+        ],
+        "systems": [
+          {
+            "text": "候选来自 COD、ICSD 和 MPDS 已报道晶体，包含 Li₇NbO₆ 与若干卤化物。",
+            "source_refs": [
+              "flow"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "methods": [
+          {
+            "text": "以 pinball 势冻结宿主简化扩散初筛，再用第一性原理动力学复核入围结构。",
+            "source_refs": [
+              "method"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "conditions": [
+          {
+            "text": "Li₇NbO₆ 的直接模拟值分别来自 500、750 与 1000 K。",
+            "source_refs": [
+              "table"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "findings": [
+          {
+            "text": "Li₇NbO₆ 计算活化能为 0.21 eV，室温电导估计约 5 mS/cm。",
+            "source_refs": [
+              "table"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "limits": [
+          {
+            "text": "筛选候选还需验证真实缺陷、相纯度和室温电导。不要把高温模拟点当成室温实测。",
+            "source_refs": [
+              "table"
+            ],
+            "kind": "reading_guide"
+          }
+        ],
+        "reproduction": [
+          {
+            "text": "从原作者保存的结构和轨迹复核 Li₇NbO₆ 的 MSD，再按文中温度拟合比较 Arrhenius 估计。",
+            "source_refs": [
+              "data"
+            ],
+            "kind": "reading_guide"
+          }
+        ]
+      },
+      "relations": []
+    },
+    "wang2026_teid": {
+      "paper_id": "wang2026_teid",
+      "doi": "10.1038/s41524-026-02307-3",
+      "sources": [
+        {
+          "id": "funnel",
+          "url": "https://www.nature.com/articles/s41524-026-02307-3_reference.pdf#page=2",
+          "scope": "article",
+          "locator": "Article in Press PDF pp. 2–4，图 1–2 与 Results"
+        },
+        {
+          "id": "transport",
+          "url": "https://www.nature.com/articles/s41524-026-02307-3_reference.pdf#page=6",
+          "scope": "article",
+          "locator": "Article in Press PDF p. 6，表 2"
+        },
+        {
+          "id": "method",
+          "url": "https://www.nature.com/articles/s41524-026-02307-3_reference.pdf#page=8",
+          "scope": "article",
+          "locator": "Article in Press PDF pp. 8–9，Methods"
+        },
+        {
+          "id": "repo",
+          "url": "https://github.com/wxd1872/TEID-dataset",
+          "scope": "author_code",
+          "locator": "作者 TEID 数据集"
+        }
+      ],
+      "sections": {
+        "research_question": [
+          {
+            "text": "怎样把生成模型提供的晶体提议变成可通过明确计算关卡的热电候选？",
+            "source_refs": [
+              "funnel"
+            ],
+            "kind": "reading_guide"
+          }
+        ],
+        "systems": [
+          {
+            "text": "四种候选包括 Na₃CaP₃ 与 Si₂Cu₃AgS₆，使用无机热电材料而非电池材料。",
+            "source_refs": [
+              "transport"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "methods": [
+          {
+            "text": "晶体扩散变分自编码器生成候选，再用 M3GNet/MEGNet、自动 DFT 和声子检查逐层筛选。",
+            "source_refs": [
+              "funnel"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "conditions": [
+          {
+            "text": "表 2 的 ZT 对应 700 K 的 n 型计算条件。",
+            "source_refs": [
+              "transport"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "findings": [
+          {
+            "text": "在 700 K，Na₃CaP₃ 与 Si₂Cu₃AgS₆ 的预测 ZT 分别为 1.59 与 2.24。",
+            "source_refs": [
+              "transport"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "limits": [
+          {
+            "text": "ZT 仅在对应温度和掺杂条件下可比较，不能把计算候选当作实验确认的新相。",
+            "source_refs": [
+              "transport"
+            ],
+            "kind": "reading_guide"
+          }
+        ],
+        "reproduction": [
+          {
+            "text": "从作者公开的结构集合重做筛选漏斗，复核最终候选的声子虚频与输运条件。",
+            "source_refs": [
+              "repo"
+            ],
+            "kind": "reading_guide"
+          }
+        ]
+      },
+      "relations": []
+    },
+    "huang2026_ht_ducklake": {
+      "paper_id": "huang2026_ht_ducklake",
+      "doi": "10.1038/s41467-026-78223-3",
+      "sources": [
+        {
+          "id": "scale",
+          "url": "https://www.nature.com/articles/s41467-026-78223-3.pdf#page=3",
+          "scope": "article",
+          "locator": "PDF pp. 3–4，图 3 与材料数据库"
+        },
+        {
+          "id": "bench",
+          "url": "https://www.nature.com/articles/s41467-026-78223-3.pdf#page=4",
+          "scope": "article",
+          "locator": "PDF pp. 4–5，图 4a 与对照测试"
+        },
+        {
+          "id": "repo",
+          "url": "https://github.com/Wolido/hea_ducklake",
+          "scope": "author_code",
+          "locator": "作者运行框架"
+        },
+        {
+          "id": "data",
+          "url": "https://doi.org/10.5281/zenodo.22075211",
+          "scope": "author_code",
+          "locator": "作者数据和代码归档"
+        }
+      ],
+      "sections": {
+        "research_question": [
+          {
+            "text": "怎样同时降低大规模成分枚举、结果存储和数据交付的开销？",
+            "source_refs": [
+              "scale"
+            ],
+            "kind": "reading_guide"
+          }
+        ],
+        "systems": [
+          {
+            "text": "案例覆盖 5,005 个六元高熵合金家族，每家族约 1,076 万种配比。",
+            "source_refs": [
+              "scale"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "methods": [
+          {
+            "text": "无状态计算节点通过任务队列分配工作，DuckLake 管理 Parquet 结果，按批写入适合查询的分区。",
+            "source_refs": [
+              "scale"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "conditions": [
+          {
+            "text": "图 4 的框架对比在一个合金家族约 1,076 万种配比上完成。",
+            "source_refs": [
+              "bench"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "findings": [
+          {
+            "text": "描述符数据库超过 10 万亿个数值。与实验对照的塑性模型预测是数据库中的另一类数据。",
+            "source_refs": [
+              "scale"
+            ],
+            "kind": "reported"
+          }
+        ],
+        "limits": [
+          {
+            "text": "比较时应把工作负载分成组成枚举、描述符推导、预测和 I/O，不能直接外推到每个候选的高精度电子结构计算。",
+            "source_refs": [
+              "bench"
+            ],
+            "kind": "reading_guide"
+          }
+        ],
+        "reproduction": [
+          {
+            "text": "从作者仓库给的小规模任务起步，检查成功率、吞吐、峰值占用和数据库分区。",
+            "source_refs": [
+              "repo"
+            ],
+            "kind": "reading_guide"
+          }
+        ]
+      },
+      "relations": []
     }
   }
 }
