@@ -160,13 +160,20 @@ class DomesticPapersTests(unittest.TestCase):
             "cn_shi2023_oxygen_vacancy_clusters", "cn_li2024_latp_migration", "cn_li2025_latp_surface",
             "cn_you2021_lipon_li_interface", "cn_zhong2021_rare_earth_lfp", "cn_shen2021_si_graphene",
             "cn_he2022_halide_cation", "cn_wang2022_ligand_field", "cn_xu2024_big_data_design",
+            "liao2026_drx_transport",
         }
         paper_ids = {paper["id"] for paper in papers}
-        self.assertEqual(len(registry["entries"]), 39)
+        self.assertEqual(len(registry["entries"]), len(canonical_ids))
         self.assertEqual({entry["paper_id"] for entry in registry["entries"]}, canonical_ids)
         self.assertTrue(canonical_ids <= paper_ids)
         self.assertEqual(sum(entry["category"] == "chinese_original" for entry in registry["entries"]), 20)
-        self.assertEqual(sum(entry["category"] == "team_english" for entry in registry["entries"]), 19)
+        self.assertEqual(sum(entry["category"] == "team_english" for entry in registry["entries"]), 20)
+        liao = entries["domestic_liao2026_drx_transport"]
+        self.assertEqual(liao["topic"], "electrode_screening")
+        self.assertEqual(
+            {(row["role"], row["name"]) for row in liao["authors_basis"]},
+            {("first", "Junhong Liao"), ("corresponding", "Tingzheng Hou")},
+        )
         self.assertTrue(all("reference" not in entry for entry in registry["entries"]))
         p7 = entries["cn_10_19799_j_cnki_2095-4239_2023_0082"]
         self.assertEqual(p7["authors_basis"][0]["institution"], "上海工程技术大学机械与汽车工程学院")

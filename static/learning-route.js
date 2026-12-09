@@ -7,6 +7,24 @@
   const normalize = (value) => String(value || '').trim().toLocaleLowerCase();
   const templates = (card) => [...card.querySelectorAll('template.paper-template')];
   const templateMatches = (node, query) => normalize(node.dataset.search || '').includes(query);
+  const addCitationActions = (article) => {
+    const links = article.querySelector?.('.paper-links');
+    if (!links || links.querySelector('[data-citation-actions]')) return;
+    const actions = document.createElement('span');
+    actions.className = 'citation-actions';
+    actions.dataset.citationActions = '';
+    const formats = article.dataset.hasDoi === '1' ? ['doi', 'bibtex'] : ['bibtex'];
+    for (const format of formats) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'citation-button';
+      button.dataset.citationAction = format;
+      button.dataset.paperId = article.dataset.paperId;
+      button.textContent = format === 'doi' ? '复制 DOI' : '复制 BibTeX';
+      actions.append(button);
+    }
+    links.append(actions);
+  };
   const mountTemplates = (card, query = '') => {
     templates(card).forEach((template) => {
       const ownerFrontier = template.closest('.frontier-card');
@@ -17,6 +35,7 @@
       if (article) {
         const mounted = article.cloneNode(true);
         mounted.dataset.search = template.dataset.search || '';
+        addCitationActions(mounted);
         template.replaceWith(mounted);
       }
     });

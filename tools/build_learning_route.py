@@ -205,11 +205,12 @@ def paper_card(pid: str, paper: dict, mapping: dict, anchor_prefix: str = "paper
     # names only. Route/stage prose and scope disclaimers otherwise make every
     # card match generic queries such as "review" or "method".
     searchable = " ".join([str(title), title_zh, str(paper.get("doi", "")), " ".join(methods)])
-    article = f'''<article class="{esc(card_class)}" id="{esc(anchor_prefix)}-{esc(pid)}" data-paper-id="{esc(pid)}">
+    doi_marker = ' data-has-doi="1"' if paper.get("doi") else ""
+    article = f'''<article class="{esc(card_class)}" id="{esc(anchor_prefix)}-{esc(pid)}" data-paper-id="{esc(pid)}"{doi_marker}>
       <h4>{esc(title)}</h4>{subtitle}<p class="paper-meta">{esc(useful_meta)}</p>
       {f'<p class="paper-purpose">{esc(rationale)}</p>' if rationale else ''}
       {f'<p class="paper-methods"><strong>方法：</strong>{esc(", ".join(methods))}</p>' if methods else ''}
-      <div class="paper-links">{link(doi, 'DOI / 出版社', external=True)} {link(route_href, '在证据库打开')} <span class="citation-actions" data-citation-actions>{f'<button type="button" class="citation-button" data-citation-action="doi" data-paper-id="{esc(pid)}">复制 DOI</button>' if paper.get('doi') else ''}<button type="button" class="citation-button" data-citation-action="bibtex" data-paper-id="{esc(pid)}">复制 BibTeX</button></span></div>
+      <div class="paper-links">{link(doi, 'DOI / 出版社', external=True)} {link(route_href, '在证据库打开')}</div>
     </article>'''
     if template:
         return f'<template class="paper-template" data-paper-id="{esc(pid)}" data-search="{esc(searchable)}">{article}</template>'
